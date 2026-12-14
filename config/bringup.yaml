@@ -1,0 +1,27 @@
+bringup:
+  use_ekf: true
+
+  lidar:
+    model: c1
+    port: /dev/lidar
+    frame_id: laser_frame
+
+  laser_tf:
+    x: 0.0
+    y: 0.0
+    z: 0.15
+    roll: 0.0
+    pitch: 0.0
+    yaw: 3.14159
+
+tangobase:
+  port: /dev/robot
+  baudrate: 115200
+
+  wheel_base: 0.179
+  wheel_radius: 0.0325
+  ppr: 4000
+
+  odom_frame: odom
+  base_frame: base_link
+  imu_frame: imu_link
