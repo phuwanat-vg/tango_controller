@@ -78,4 +78,6 @@ def main():
         print('Failed:', result)
     rclpy.shutdown()
 
-main()
+
+if __name__ == '__main__':
+    main()

@@ -31,6 +31,10 @@ setup(
         'console_scripts': [
             'tangobase_interface = tango_controller.tangobase_interface:main',
             'p2p_mqtt = tango_controller.p2p_mqtt:main',
+            'p2p = tango_controller.p2p:main',
+            'waypoint = tango_controller.waypoint:main',
+            'follow_path = tango_controller.follow_path:main',
+            'simple_mqtt = tango_controller.simple_mqtt:main',
         ],
     },
 )

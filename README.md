@@ -132,11 +132,12 @@ In RViz:
 Run these while Nav2 is running. Edit the coordinates in each file to suit your map. They are in the `map` frame, in metres and degrees.
 
 ```bash
-cd ~/ros2_ws/src/tango_controller/tango_controller
-python3 p2p.py           # go to one pose
-python3 waypoint.py      # visit each waypoint in turn
-python3 follow_path.py   # follow a straight-line path through the listed points
+ros2 run tango_controller p2p           # go to one pose
+ros2 run tango_controller waypoint      # visit each waypoint in turn
+ros2 run tango_controller follow_path   # follow a straight-line path through the listed points
 ```
+
+Because the workspace is built with `--symlink-install`, changes to these scripts take effect without a rebuild. A new script needs an entry in `setup.py` and another `colcon build`.
 
 ## MQTT
 
@@ -152,11 +153,10 @@ A new goal replaces the one in progress.
 The broker address, username and password in `p2p_mqtt.py` and `simple_mqtt.py` are placeholders (`xxx`). Put in your own before running, and do not commit real credentials.
 
 ```bash
-cd ~/ros2_ws/src/tango_controller/tango_controller
-python3 p2p_mqtt.py
+ros2 run tango_controller p2p_mqtt
 ```
 
-`simple_mqtt.py` only checks that the broker connection works.
+`ros2 run tango_controller simple_mqtt` only checks that the broker connection works.
 
 ## Base interface
 

@@ -77,4 +77,6 @@ def main():
     rclpy.shutdown()
     print("bye")
 
-main()
+
+if __name__ == '__main__':
+    main()
